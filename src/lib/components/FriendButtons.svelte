@@ -51,7 +51,7 @@
       name: "jaglekon",
       url: "https://jaglekon.de",
       color: "#2f1e2e",
-      image: "https://jaglekon.de/images/Button.png",
+      image: "https://jaglekon.de/button",
     },
     {
       name: "baumsplitter41",
